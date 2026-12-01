@@ -1,0 +1,55 @@
+{
+	"name": "n8n-nodes-mapsharvest",
+	"version": "0.1.0",
+	"description": "Maps Harvest for n8n: turn any Google Maps search into a list of leads.",
+	"license": "MIT",
+	"homepage": "https://www.mapsharvest.com/integrations/n8n",
+	"keywords": [
+		"n8n-community-node-package",
+		"maps harvest",
+		"google maps",
+		"lead generation",
+		"local business"
+	],
+	"author": {
+		"name": "Maps Harvest",
+		"email": "welcome@mapsharvest.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/OMD-Growth/n8n-nodes-mapsharvest.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/MapsHarvestApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/MapsHarvest/MapsHarvest.node.js",
+			"dist/nodes/MapsHarvestTrigger/MapsHarvestTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "20.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
