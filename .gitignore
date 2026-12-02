@@ -1,2 +1,5 @@
 dist
 node_modules
+
+# internal publishing notes, kept local
+PUBLISHING.md
