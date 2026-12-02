@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-mapsharvest",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Maps Harvest for n8n: turn any Google Maps search into a list of leads.",
 	"license": "MIT",
 	"homepage": "https://www.mapsharvest.com/integrations/n8n",

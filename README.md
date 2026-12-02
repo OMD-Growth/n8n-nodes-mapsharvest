@@ -63,4 +63,5 @@ The account runs one search at a time; starting another while one runs returns a
 
 ## Version history
 
+- 0.1.1: published from GitHub Actions with npm provenance.
 - 0.1.0: first release. Start, Get, Get Leads, Get Many and Stop, plus the Search Finished trigger.
